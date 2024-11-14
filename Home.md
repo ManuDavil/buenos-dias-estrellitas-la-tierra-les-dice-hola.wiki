@@ -15,4 +15,4 @@ idl.python  =
 ![Imagen de WhatsApp 2024-11-13 a las 21 04 58_07098af9](https://github.com/user-attachments/assets/4b2b558e-a9a4-4d8b-a56e-e89aed6ca114)
 
 
-(referencia a charli en la fabrica de chocolates, mi peli fav)
+(referencia a Charlie en la fabrica de chocolates, mi peli fav)
